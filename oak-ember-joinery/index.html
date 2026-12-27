@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Oak &amp; Ember Joinery | Digi Sense demo of a custom website, booking app and enquiry automation</title>
+  <meta name="description" content="Demo site by Fahad Latif / Digi Sense. Fictional joinery studio with a custom website, booking desk and simulated enquiry automation. Sample data only.">
+  <meta name="theme-color" content="#1c1916">
+  <meta property="og:title" content="Oak &amp; Ember Joinery — Digi Sense demo">
+  <meta property="og:description" content="Try a fictional booking, watch it land in a studio desk, and run a simulated follow-up flow. Built by Fahad Latif / Digi Sense.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Fraunces:opsz,wght@9..144,500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231c1916'/%3E%3Cpath d='M7 25V12l9-5 9 5v13' fill='none' stroke='%23c4a574' stroke-width='1.8'/%3E%3Cpath d='M13 25v-7h6v7' fill='none' stroke='%23c4a574' stroke-width='1.8'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="demo-bar">
+    <div class="wrap">
+      <strong>Digi Sense demo</strong>
+      <span>Fictional business. Sample data only. Automation is a simulation, not a live AI model.</span>
+      <a href="https://digisense.tech">Fahad Latif / Digi Sense</a>
+    </div>
+  </div>
+
+  <div class="site-shell">
+    <header class="top">
+      <div class="wrap">
+        <a class="brand" href="#main">
+          <span class="mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 19V8l8-4 8 4v11"/><path d="M9 19v-6h6v6"/></svg>
+          </span>
+          <span>
+            <b>Oak &amp; Ember</b>
+            <small>Joinery · Port Ellenmere</small>
+          </span>
+        </a>
+        <nav class="links" aria-label="Primary">
+          <a href="#work">Work</a>
+          <a href="#book">Book</a>
+          <a href="#visit">Visit</a>
+          <a href="#desk" id="open-desk-nav">Studio desk</a>
+        </nav>
+        <div class="nav-actions">
+          <a class="btn btn-p" href="#book">Send an enquiry</a>
+          <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+            <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="wrap mobile-nav" id="mobile-nav">
+        <a href="#work">Work</a>
+        <a href="#book">Book</a>
+        <a href="#visit">Visit</a>
+        <a href="#desk" id="open-desk-nav-m">Studio desk</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <p class="kicker">Custom website demo</p>
+            <h1>Fitted work, made in the workshop</h1>
+            <p class="lead">Oak &amp; Ember is a fictional joinery studio. This page shows a custom-coded business site, a booking desk, and a simulated enquiry flow a small workshop could run.</p>
+            <div class="hero-cta">
+              <a class="btn btn-p" href="#book">Book or enquire</a>
+              <a class="btn btn-s" href="#desk" id="hero-desk">Open the studio desk</a>
+            </div>
+            <p class="hero-note">Nothing here is sent to a server. Try a booking, then open the desk to see the same record.</p>
+          </div>
+          <div class="scene" aria-hidden="true">
+            <svg class="art" viewBox="0 0 640 460" role="img">
+              <rect width="640" height="460" fill="#1c1916"/>
+              <rect x="0" y="300" width="640" height="160" fill="#26221e"/>
+              <rect x="48" y="318" width="544" height="18" rx="2" fill="#3a332c"/>
+              <rect x="86" y="168" width="210" height="150" fill="#8a6840"/>
+              <rect x="98" y="180" width="186" height="126" fill="#c4a574"/>
+              <rect x="98" y="180" width="90" height="126" fill="#b89564"/>
+              <rect x="186" y="236" width="10" height="18" rx="2" fill="#1c1916"/>
+              <rect x="330" y="196" width="168" height="122" fill="#6f5434"/>
+              <rect x="342" y="208" width="144" height="46" fill="#d7bc8c"/>
+              <rect x="342" y="262" width="144" height="44" fill="#c4a574"/>
+              <circle cx="470" cy="284" r="4" fill="#1c1916"/>
+              <rect x="150" y="292" width="18" height="28" fill="#5a4630"/>
+              <rect x="214" y="292" width="18" height="28" fill="#5a4630"/>
+              <rect x="392" y="318" width="70" height="8" fill="#8a6840"/>
+              <path d="M120 150c18-28 46-28 62 0" fill="none" stroke="#c4a574" stroke-width="3"/>
+              <rect x="500" y="250" width="54" height="10" rx="2" fill="#9a3f1c"/>
+              <rect x="518" y="236" width="8" height="28" fill="#efe9df"/>
+            </svg>
+            <div class="ticket">
+              <div class="job">OE-1042</div>
+              <b>Wall units, oak</b>
+              <p>Measure booked. Sample fronts on the bench.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="block" id="work">
+        <div class="wrap">
+          <p class="kicker">The workshop</p>
+          <h2>Three kinds of work</h2>
+          <p class="sub">The public site stays simple: what the studio makes, how a job moves, and a clear way to get in touch.</p>
+          <div class="svc">
+            <article class="card">
+              <div class="icon-box"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-7h6v7"/></svg></div>
+              <h3>Kitchens</h3>
+              <p>Wall and base units, made to the room, with a measure before any cutting starts.</p>
+            </article>
+            <article class="card">
+              <div class="icon-box"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M10 10v10"/></svg></div>
+              <h3>Fitted furniture</h3>
+              <p>Wardrobes, alcove shelves and benches that sit flush with the walls they belong to.</p>
+            </article>
+            <article class="card">
+              <div class="icon-box"><svg viewBox="0 0 24 24"><path d="M14 7l3 3-8 8H6v-3z"/><path d="M13 8l3 3"/></svg></div>
+              <h3>Repair</h3>
+              <p>Drawers, runners and tired joints brought back to the bench instead of replaced in a rush.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="block alt">
+        <div class="wrap">
+          <p class="kicker">How a job moves</p>
+          <h2>From first note to fitted work</h2>
+          <div class="steps">
+            <div class="step"><div class="n">01</div><div><h3>Enquire or book</h3><p>A short form captures the work, the preferred time, and a way to reply.</p></div></div>
+            <div class="step"><div class="n">02</div><div><h3>Studio desk</h3><p>The same record appears for the workshop, with status, notes and a job number.</p></div></div>
+            <div class="step"><div class="n">03</div><div><h3>Follow-up flow</h3><p>A simulated agent categorises the note, drafts a reply, and sets a reminder.</p></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="wrap">
+          <p class="kicker">Recent pieces</p>
+          <h2>Work drawn for this demo</h2>
+          <p class="sub">Illustrations, not photographs of a real workshop. A live client site would use the studio’s own pictures.</p>
+          <div class="work">
+            <figure class="piece">
+              <svg viewBox="0 0 480 280"><rect width="480" height="280" fill="#26221e"/><rect x="70" y="48" width="340" height="184" fill="#8a6840"/><rect x="86" y="64" width="150" height="152" fill="#c4a574"/><rect x="244" y="64" width="150" height="152" fill="#b89564"/><rect x="214" y="128" width="12" height="22" rx="2" fill="#1c1916"/></svg>
+              <figcaption><b>Alcove wardrobe</b><span>Oak fronts, quiet close</span></figcaption>
+            </figure>
+            <figure class="piece">
+              <svg viewBox="0 0 320 280"><rect width="320" height="280" fill="#26221e"/><rect x="48" y="70" width="224" height="28" fill="#c4a574"/><rect x="48" y="118" width="224" height="28" fill="#b89564"/><rect x="48" y="166" width="224" height="28" fill="#8a6840"/></svg>
+              <figcaption><b>Hall shelves</b><span>Three boards, hidden brackets</span></figcaption>
+            </figure>
+            <figure class="piece">
+              <svg viewBox="0 0 320 280"><rect width="320" height="280" fill="#26221e"/><rect x="54" y="150" width="212" height="22" fill="#c4a574"/><rect x="70" y="172" width="16" height="48" fill="#6f5434"/><rect x="234" y="172" width="16" height="48" fill="#6f5434"/></svg>
+              <figcaption><b>Window bench</b><span>Ash seat, oak legs</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="block alt" id="book">
+        <div class="wrap">
+          <p class="kicker">Booking and enquiries</p>
+          <h2>Send a note to the workshop</h2>
+          <p class="sub">Use any fictional name. The record stays in this browser and appears on the studio desk.</p>
+          <div class="book-grid">
+            <div>
+              <form class="sheet" id="enquiry-form" novalidate>
+                <div class="fields">
+                  <div class="choice" id="f-kind">
+                    <span style="font-size:14px;font-weight:500">What do you need</span>
+                    <label><input type="radio" name="kind" value="enquiry" checked> An enquiry about work</label>
+                    <label><input type="radio" name="kind" value="booking"> A workshop visit</label>
+                    <p class="err">Choose enquiry or visit.</p>
+                  </div>
+                  <div class="row2">
+                    <label class="f" id="f-name">Name
+                      <input id="name" name="name" autocomplete="name" maxlength="80">
+                      <span class="err">Enter a name.</span>
+                    </label>
+                    <label class="f" id="f-email">Email
+                      <input id="email" name="email" type="email" autocomplete="email" maxlength="120">
+                      <span class="err">Enter a valid email.</span>
+                    </label>
+                  </div>
+                  <div class="row2">
+                    <label class="f" id="f-service">Service
+                      <select id="service" name="service">
+                        <option value="">Choose one</option>
+                        <option>Kitchen fitting</option>
+                        <option>Fitted furniture</option>
+                        <option>Repair or restoration</option>
+                        <option>Workshop visit</option>
+                      </select>
+                      <span class="err">Choose a service.</span>
+                    </label>
+                    <label class="f" id="f-when">Preferred time
+                      <input id="when" name="when" maxlength="80" placeholder="Thursday morning">
+                      <span class="err">Add a preferred time.</span>
+                    </label>
+                  </div>
+                  <label class="f" id="f-message">The work
+                    <textarea id="message" name="message" maxlength="600" placeholder="What should the workshop know?"></textarea>
+                    <span class="err">Write a short note, at least a sentence.</span>
+                  </label>
+                  <button class="btn btn-p" type="submit">Save to the demo desk</button>
+                  <p class="fine">Demo form. Nothing is emailed or stored on a server. Do not enter real personal details.</p>
+                </div>
+              </form>
+              <div class="ok-panel" id="ok-panel" role="status" aria-live="polite">
+                <h3>Saved, <span id="ok-name">there</span></h3>
+                <p class="sub">The job is on the studio desk in this browser. Open the desk to see it, then run the simulated follow-up.</p>
+                <div class="sum" id="ok-sum"></div>
+                <div class="hero-cta">
+                  <button class="btn btn-d" type="button" id="open-desk">Open studio desk</button>
+                  <button class="btn btn-s" type="button" id="another">Send another</button>
+                </div>
+              </div>
+            </div>
+            <aside class="card aside-card">
+              <h3>Workshop hours</h3>
+              <p>Fictional hours for the demo studio.</p>
+              <table class="hours">
+                <tr><th>Tuesday to Friday</th><td>09:00–17:00</td></tr>
+                <tr><th>Saturday</th><td>09:00–13:00</td></tr>
+                <tr><th>Sunday and Monday</th><td>Closed</td></tr>
+              </table>
+              <ul>
+                <li>Visits are by appointment</li>
+                <li>Repairs can be dropped at the bench</li>
+                <li>No prices are listed in this demo</li>
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="block" id="visit">
+        <div class="wrap">
+          <p class="kicker">Find the workshop</p>
+          <h2>Port Ellenmere</h2>
+          <p class="sub">A made-up harbour town, used so this demo does not point at a real business or address.</p>
+          <div class="visit">
+            <div class="place">
+              <div class="job">OE workshop</div>
+              <h3>14 Quay Lane</h3>
+              <p>Port Ellenmere. Timber yard at the back, bench room facing the lane. Demo address only.</p>
+            </div>
+            <div class="card">
+              <h3>What this page is showing</h3>
+              <p>A custom-coded site for a small business, plus the app and automation a studio would use after the form is sent.</p>
+              <ul>
+                <li>Public website with booking and enquiry</li>
+                <li>Management view of the same records</li>
+                <li>Simulated categorize, draft and reminder steps</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site">
+      <div class="wrap">
+        <p>Oak &amp; Ember Joinery is a fictional studio created for this demonstration.</p>
+        <div class="credit">
+          Demo by Fahad Latif / <a href="https://digisense.tech">Digi Sense</a>. Custom-coded website, web app and automation sample. Sample data only.
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div class="desk" id="desk" aria-hidden="true">
+    <div class="desk-shell">
+      <aside class="side">
+        <a class="brand" href="#main" id="brand-back">
+          <span class="mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 19V8l8-4 8 4v11"/><path d="M9 19v-6h6v6"/></svg>
+          </span>
+          <span>
+            <b>Studio desk</b>
+            <small>Oak &amp; Ember demo</small>
+          </span>
+        </a>
+        <nav aria-label="Desk">
+          <button class="navi" type="button" data-panel="inbox" aria-current="page">
+            <svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="M4 13h5l1.5 2h3L15 13h5"/></svg>
+            Inbox
+          </button>
+          <button class="navi" type="button" data-panel="calendar">
+            <svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>
+            Reminders
+          </button>
+          <button class="navi" type="button" data-panel="flow">
+            <svg viewBox="0 0 24 24"><circle cx="6" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="18" cy="12" r="2"/><path d="M8 12h2M14 12h2"/></svg>
+            Automation
+          </button>
+        </nav>
+        <button class="btn btn-s back" type="button" id="back-site">Back to website</button>
+        <button class="btn btn-s back" type="button" id="reset-demo">Reset sample data</button>
+      </aside>
+      <div class="desk-main">
+        <div class="desk-head">
+          <div>
+            <h1 id="desk-title" tabindex="-1">Workshop inbox</h1>
+            <p>Sample jobs for a fictional studio. Records stay in this browser.</p>
+          </div>
+        </div>
+        <div class="stats">
+          <div class="stat"><span>New</span><b id="stat-open">0</b></div>
+          <div class="stat"><span>All jobs</span><b id="stat-all">0</b></div>
+          <div class="stat"><span>Visits</span><b id="stat-book">0</b></div>
+          <div class="stat"><span>Automated</span><b id="stat-auto">0</b></div>
+        </div>
+
+        <div id="panel-inbox" class="inbox">
+          <div class="list">
+            <h2>Enquiries and visits</h2>
+            <div id="inbox-list"></div>
+          </div>
+          <div class="detail">
+            <h2>Job sheet</h2>
+            <div class="body" id="detail-body"></div>
+          </div>
+        </div>
+
+        <div id="panel-calendar" class="panel hidden">
+          <h2>Scheduled reminders</h2>
+          <div class="cal" id="cal-list"></div>
+        </div>
+
+        <div id="panel-flow" class="panel hidden">
+          <h2>Example automation flow</h2>
+          <div class="body" style="padding:16px;display:grid;gap:12px">
+            <p class="sim-note">Simulation only. The desk uses keyword rules and reply templates. It does not call a live AI model, and it does not send email.</p>
+            <div id="flow-explain"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+  <script>
+    document.getElementById("hero-desk").addEventListener("click", function (e) {
+      e.preventDefault();
+      document.getElementById("open-desk-nav").click();
+    });
+    document.getElementById("brand-back").addEventListener("click", function (e) {
+      e.preventDefault();
+      document.getElementById("back-site").click();
+    });
+  </script>
+</body>
+</html>
